@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+chroma_db/
+data/synthetic/*
+!data/synthetic/.gitkeep
+*.joblib
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+.DS_Store
