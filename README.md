@@ -34,8 +34,9 @@ cd backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-alembic upgrade head               # creates the roles table
-python -m app.db.seed              # inserts the 7 roles
+alembic upgrade head               # creates all tables
+python -m app.db.seed              # roles + permissions
+python -m app.db.seed_demo         # synthetic doctors, patients, appointments
 uvicorn app.main:app --reload --port 8000
 # open http://localhost:8000/health and http://localhost:8000/docs
 
@@ -47,7 +48,7 @@ npm run dev
 # open http://localhost:5173  -> "API status: connected"
 ```
 
-See `docs/SETUP.md` for troubleshooting and the Git workflow.
+See `docs/SETUP.md` for troubleshooting and the Git workflow, and `docs/DAY2.md` for the Day 2 guide.
 
 ## Team workflow
 
